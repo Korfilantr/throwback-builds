@@ -41,7 +41,7 @@
           "version": "1.0.34",
           "buildVersion": "34",
           "date": "2026-12-05T11:37:11Z",
-          "localizedDescription": "Fix build: batchDate before workers in the importMoments call",
+          "localizedDescription": "Likes backup (Settings: save and restore your liked clips); Recently watched in the Library; Settings > Activity shows what the app is doing; faster imports (frames read only when needed, two files at once); less background work; a switch between the current and the 1.0.29 way of joining recordings, with counts of where they differ.",
           "downloadURL": "https://github.com/Korfilantr/throwback-builds/releases/download/v1.0.34/Throwback.ipa",
           "size": 6713457,
           "minOSVersion": "17.0"
