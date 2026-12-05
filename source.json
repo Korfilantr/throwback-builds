@@ -38,6 +38,15 @@
       ],
       "versions": [
         {
+          "version": "1.0.34",
+          "buildVersion": "34",
+          "date": "2026-12-05T11:37:11Z",
+          "localizedDescription": "Fix build: batchDate before workers in the importMoments call",
+          "downloadURL": "https://github.com/Korfilantr/throwback-builds/releases/download/v1.0.34/Throwback.ipa",
+          "size": 6713457,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.32",
           "buildVersion": "32",
           "date": "2026-12-02T08:30:46Z",
@@ -162,15 +171,6 @@
           "downloadURL": "https://github.com/Korfilantr/throwback-builds/releases/download/v1.0.5/Throwback.ipa",
           "size": 1292619,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.3",
-          "buildVersion": "3",
-          "date": "2026-11-05T20:54:13Z",
-          "localizedDescription": "Publish each build to an AltStore source",
-          "downloadURL": "https://github.com/Korfilantr/throwback-builds/releases/download/v1.0.3/Throwback.ipa",
-          "size": 1071094,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -179,11 +179,11 @@
           "NSPhotoLibraryAddUsageDescription": "Throwback saves a clip to your Photos only when you choose Save in the share sheet."
         }
       },
-      "version": "1.0.32",
-      "versionDate": "2026-12-02T08:30:46Z",
-      "versionDescription": "1.0.31: grouping by time again; imports never delete a clip",
-      "downloadURL": "https://github.com/Korfilantr/throwback-builds/releases/download/v1.0.32/Throwback.ipa",
-      "size": 6581352,
+      "version": "1.0.34",
+      "versionDate": "2026-12-05T11:37:11Z",
+      "versionDescription": "Fix build: batchDate before workers in the importMoments call",
+      "downloadURL": "https://github.com/Korfilantr/throwback-builds/releases/download/v1.0.34/Throwback.ipa",
+      "size": 6713457,
       "iconURL": "https://raw.githubusercontent.com/Korfilantr/throwback-builds/main/icon.png"
     }
   ],
